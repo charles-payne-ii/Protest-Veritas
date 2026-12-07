@@ -1,0 +1,171 @@
+ccode,country,region
+,,
+20,Canada,North America
+40,Cuba,North America
+41,Haiti,North America
+42,Dominican Republic,North America
+51,Jamaica,North America
+70,Mexico,North America
+90,Guatemala,Central America
+91,Honduras,Central America
+92,El Salvador,Central America
+93,Nicaragua,Central America
+94,Costa Rica,Central America
+95,Panama,Central America
+100,Colombia,South America
+101,Venezuela,South America
+110,Guyana,South America
+115,Suriname,South America
+130,Ecuador,South America
+135,Peru,South America
+140,Brazil,South America
+145,Bolivia,South America
+150,Paraguay,South America
+155,Chile,South America
+160,Argentina,South America
+165,Uruguay,South America
+200,United Kingdom,Europe
+205,Ireland,Europe
+210,Netherlands,Europe
+211,Belgium,Europe
+212,Luxembourg,Europe
+220,France,Europe
+225,Switzerland,Europe
+230,Spain,Europe
+235,Portugal,Europe
+255,Germany,Europe
+260,Germany West,Europe
+265,Germany East,Europe
+290,Poland,Europe
+305,Austria,Europe
+310,Hungary,Europe
+315,Czechoslovakia,Europe
+316,Czech Republic,Europe
+317,Slovak Republic,Europe
+325,Italy,Europe
+339,Albania,Europe
+341,Kosovo,Europe
+342,Serbia,Europe
+343,Macedonia,Europe
+344,Croatia,Europe
+345,Yugoslavia,Europe
+346,Bosnia,Europe
+347,Serbia and Montenegro,Europe
+347,Yugoslavia,Europe
+348,Montenegro,Europe
+349,Slovenia,Europe
+350,Greece,Europe
+352,Cyprus,Europe
+355,Bulgaria,Europe
+359,Moldova,Europe
+360,Romania,Europe
+364,USSR,Europe
+365,Russia,Europe
+366,Estonia,Europe
+367,Latvia,Europe
+368,Lithuania,Europe
+369,Ukraine,Europe
+370,Belarus,Europe
+371,Armenia,Europe
+372,Georgia,Europe
+373,Azerbaijan,Europe
+375,Finland,Europe
+380,Sweden,Europe
+385,Norway,Europe
+390,Denmark,Europe
+402,Cape Verde,Africa
+404,Guinea-Bissau,Africa
+411,Equatorial Guinea,Africa
+420,Gambia,Africa
+432,Mali,Africa
+433,Senegal,Africa
+434,Benin,Africa
+435,Mauritania,Africa
+436,Niger,Africa
+437,Ivory Coast,Africa
+438,Guinea,Africa
+439,Burkina Faso,Africa
+450,Liberia,Africa
+451,Sierra Leone,Africa
+452,Ghana,Africa
+461,Togo,Africa
+471,Cameroon,Africa
+475,Nigeria,Africa
+481,Gabon,Africa
+482,Central African Republic,Africa
+483,Chad,Africa
+484,Congo Brazzaville,Africa
+490,Congo Kinshasa,Africa
+500,Uganda,Africa
+501,Kenya,Africa
+510,Tanzania,Africa
+516,Burundi,Africa
+517,Rwanda,Africa
+520,Somalia,Africa
+522,Djibouti,Africa
+525,South Sudan,Africa
+529,Ethiopia,Africa
+530,Ethiopia,Africa
+531,Eritrea,Africa
+540,Angola,Africa
+541,Mozambique,Africa
+551,Zambia,Africa
+552,Zimbabwe,Africa
+553,Malawi,Africa
+560,South Africa,Africa
+565,Namibia,Africa
+570,Lesotho,Africa
+571,Botswana,Africa
+572,Swaziland,Africa
+580,Madagascar,Africa
+581,Comoros,Africa
+590,Mauritius,Africa
+600,Morocco,MENA
+615,Algeria,MENA
+616,Tunisia,MENA
+620,Libya,MENA
+625,Sudan,MENA
+630,Iran,MENA
+640,Turkey,MENA
+645,Iraq,MENA
+651,Egypt,MENA
+652,Syria,MENA
+660,Lebanon,MENA
+663,Jordan,MENA
+670,Saudi Arabia,MENA
+678,Yemen,MENA
+679,Yemen,MENA
+690,Kuwait,MENA
+692,Bahrain,MENA
+694,Qatar,MENA
+696,United Arab Emirate,MENA
+698,Oman,MENA
+700,Afghanistan,Asia
+701,Turkmenistan,Asia
+702,Tajikistan,Asia
+703,Kyrgyzstan,Asia
+704,Uzbekistan,Asia
+705,Kazakhstan,Asia
+710,China,Asia
+712,Mongolia,Asia
+713,Taiwan,Asia
+731,North Korea,Asia
+732,South Korea,Asia
+740,Japan,Asia
+750,India,Asia
+760,Bhutan,Asia
+770,Pakistan,Asia
+771,Bangladesh,Asia
+775,Myanmar,Asia
+780,Sri Lanka,Asia
+790,Nepal,Asia
+800,Thailand,Asia
+811,Cambodia,Asia
+812,Laos,Asia
+816,Vietnam,Asia
+820,Malaysia,Asia
+830,Singapore,Asia
+840,Philippines,Asia
+850,Indonesia,Asia
+860,Timor Leste,Asia
+910,Papua New Guinea,Oceania
