@@ -1,6 +1,14 @@
+USE protest_db;
+
 SELECT * FROM protests;
 SELECT * FROM campaigns;
 SELECT * FROM countries;
+
+
+SELECT DISTINCT protestsize
+FROM protests
+LIMIT 30;
+
 
 -- Top 10 countries by number of protests
 SELECT c.country, COUNT(*) AS num_protests
