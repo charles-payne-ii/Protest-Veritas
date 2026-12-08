@@ -2,6 +2,10 @@ CREATE DATABASE IF NOT EXISTS protest_db;
 
 USE protest_db;
 
+DROP TABLE IF EXISTS protests;
+DROP TABLE IF EXISTS campaigns;
+DROP TABLE IF EXISTS countries;
+
 CREATE TABLE IF NOT EXISTS `countries` (
 	`country` VARCHAR(255),
 	`region` VARCHAR(255),
@@ -12,8 +16,8 @@ CREATE TABLE IF NOT EXISTS `countries` (
 
 CREATE TABLE IF NOT EXISTS `campaigns` (
 	`campaign_id` BIGINT UNSIGNED NOT NULL UNIQUE,
-	`protesteridentity` VARCHAR(255),
-	`protesterdemand1` VARCHAR(255),
+	`protesteridentity` TEXT,
+	`protesterdemand1` TEXT,
 	`campaign_start_date` DATETIME,
 	`campaign_end_date` DATETIME,
 	`num_protests` BIGINT UNSIGNED,
@@ -29,7 +33,7 @@ CREATE TABLE IF NOT EXISTS `protests` (
 	`country_id` BIGINT UNSIGNED,
 	`start_date` DATETIME,
 	`end_date` DATETIME,
-	`location` VARCHAR(255),
+	`location` TEXT,
 	`participants_num` BIGINT UNSIGNED,
 	`protestsize` VARCHAR(255),
 	`protesterviolence` TINYINT,
