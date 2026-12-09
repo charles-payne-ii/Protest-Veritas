@@ -6,6 +6,7 @@
 .venv-old/
 venv/
 env/
+run/
 
 # --------------------------------------------------
 # Python caches and generated files
@@ -39,6 +40,7 @@ dist/
 # --------------------------------------------------
 .anaconda/
 .anaconda_projects/
+anaconda_projects/
 .conda/
 
 # --------------------------------------------------
@@ -65,5 +67,11 @@ Desktop.ini
 # --------------------------------------------------
 # Project-specific exclusions
 # --------------------------------------------------
-# Add additional patterns here when necessary.
 # Do not exclude all CSV, notebook or presentation files.
+
+# Old slide drafts (final deck is slides/protest_veritas_presentation.pptx)
+slides/protest_veritas_option*.pptx
+
+# Scratch notebooks
+Untitled*.ipynb
+
