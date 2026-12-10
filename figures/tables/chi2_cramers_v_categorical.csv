@@ -1,0 +1,5 @@
+feature,chi2,p_value,cramers_v
+protesteridentity,5661.2,0.0,0.687
+country,1218.7,0.0,0.319
+region,268.6,0.0,0.15
+protesterdemand1,165.5,0.0,0.117

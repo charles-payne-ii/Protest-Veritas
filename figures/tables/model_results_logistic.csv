@@ -1,0 +1,6 @@
+Model,Test Accuracy,Test Precision (Violence),Test Recall (Violence)
+Dummy Baseline,0.623,0.282,0.273
+Logistic Protester Violence - Balanced,0.699,0.454,0.657
+Logistic State Violence - Balanced,0.754,0.312,0.653
+Logistic Mutual Violence - Balanced,0.792,0.18,0.55
+Logistic State Violence with Protester Violence,0.767,0.325,0.648

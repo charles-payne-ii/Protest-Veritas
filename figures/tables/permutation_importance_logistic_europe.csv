@@ -1,0 +1,9 @@
+feature,mean,std
+country,0.231,0.018
+protesteridentity,0.126,0.02
+protesterdemand1,0.029,0.008
+num_protests,0.018,0.014
+log_duration_days,0.008,0.013
+region,0.0,0.0
+log_participant_num,0.0,0.004
+year,-0.004,0.005

@@ -1,0 +1,6 @@
+Model,Test Accuracy,Test Precision (Violence),Test Recall (Violence)
+Dummy Baseline,0.623,0.282,0.273
+KNN Protester Violence,0.741,0.515,0.391
+KNN State Violence,0.872,0.563,0.294
+KNN Mutual Violence,0.921,0.31,0.104
+KNN State Violence with Protestor Violence,0.876,0.585,0.325

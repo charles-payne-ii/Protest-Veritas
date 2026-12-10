@@ -1,0 +1,11 @@
+country,num_protests,median_participants,protester_violence_share
+Algeria,66,10000.0,0.091
+Lebanon,62,10000.0,0.468
+China,56,1800.0,0.5
+United Kingdom,32,100.0,0.094
+Sudan,28,1000.0,0.143
+France,28,29000.0,0.429
+Benin,27,100.0,0.074
+India,23,100.0,0.478
+Iraq,19,1000.0,0.947
+Serbia,19,1000.0,0.0
